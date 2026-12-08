@@ -4,7 +4,7 @@
 
 *Security videos from my Spanish-language YouTube channel: networking, cryptography, Linux, real-world vulnerabilities and hacking stories.*
 
-Los más vistos: [El modelo TCP/IP para hackers](https://youtu.be/iiwVI5W_5vk) y [OPSEC: vuélvete invisible dentro del internet](https://youtu.be/b3UIATOmFVk).
+El más visto: [OPSEC: vuélvete invisible dentro del internet](https://youtu.be/b3UIATOmFVk).
 
 ## Contenido
 
@@ -19,16 +19,11 @@ Los más vistos: [El modelo TCP/IP para hackers](https://youtu.be/iiwVI5W_5vk) y
 
 ## Redes
 
-- [EL MODELO TCP/IP PARA HACKERS (Modelo OSI)](https://youtu.be/iiwVI5W_5vk)
 - [TCP vs UDP: Diferencias clave entre los dos protocolos](https://youtu.be/TlBln-of-Ds)
-- [TCP para HACKERS: Three Way Handshake EXPLICADO](https://youtu.be/-L96KMfz7Lo)
 - [Qué es Tor y Cómo Funciona](https://youtu.be/IEDUD4I8tz0)
 
 ## Criptografía
 
-- [Criptografía para HACKERS: Introducción](https://youtu.be/e_DcdH_Pp9A)
-- [Criptografía para HACKERS: Cifrado Simétrico](https://youtu.be/oMc7EAiHsQ0)
-- [Criptografía Para HACKERS #3: Cifrado Asimétrico](https://youtu.be/FPtWResnPec)
 - [Criptografía #4: Funciones Hash EXPLICADAS](https://youtu.be/ls0dlcv_-4o)
 - [COMPUTADORAS CUÁNTICAS: La Amenaza de la Criptografía Moderna](https://youtu.be/ojtQn-hMJhE)
 
@@ -70,18 +65,14 @@ Los más vistos: [El modelo TCP/IP para hackers](https://youtu.be/iiwVI5W_5vk) y
 ## OPSEC y cómo empezar
 
 - [OPSEC: Vuélvete invisible dentro del internet](https://youtu.be/b3UIATOmFVk)
-- [Guía Práctica: Cómo Convertirte en un Hacker](https://youtu.be/Kn8N6MdluX0)
 
 ## Historias de hacking
 
-- [Cómo Capturaron al Admin del Foro Hacker Mas Conocido](https://youtu.be/-cFELrf5gkY)
 - [El hackeo que arruinó fin de año...](https://youtu.be/48CF01CNo1w)
 - [Binance 2026: El Robo de Cripto Más Grande  de la Historia](https://youtu.be/r56YFOELeaQ)
 - [ANOM: Cuando El FBI Montó Un Negocio De Celulares Encriptados](https://youtu.be/LAvWz1UyWsM)
 - [SIMCARTEL: 40,000 TARJETAS SIM CONFISCADAS](https://youtu.be/pRL3Er9EAh0)
-- [GRANJEROS HACKERS: Superando Limitaciones Injustas](https://youtu.be/fKe1LPbqHkA)
 - [Hackeó la NASA en busca de OVNIS](https://youtu.be/NHxNBUjRuXw)
-- [Sabu: ¿Maestro Hacker o Traidor?](https://youtu.be/XKrJFk1Yb9w)
 - [La caída del rey de la DEEP WEB](https://youtu.be/RZYv-IWtYno)
 - [JOHN MCAFEE: ¿Millonario, criminal y... genio?](https://youtu.be/srr7OhuoTAA)
 
